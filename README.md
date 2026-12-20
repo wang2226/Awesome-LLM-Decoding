@@ -578,6 +578,13 @@ Model: ![](https://img.shields.io/badge/LLM-red)
     ![](https://img.shields.io/badge/AID-blue)
     ![](https://img.shields.io/badge/LVLM-red)
 
+- **Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping**  
+    *Hanze Li, Jinhao You, Yichen Guo, Kai Tang, Shuangyang Xie, Xiande Huang*.
+    [[pdf](https://arxiv.org/pdf/2606.00819)]
+    ![](https://img.shields.io/badge/DeLask-blue)
+    ![](https://img.shields.io/badge/ICASSP2026-brown)
+    ![](https://img.shields.io/badge/LLM-red)
+
 ##### Improve Safety
 
 - **SafeInfer: Context Adaptive Decoding Time Safety Alignment for Large Language Models**  
