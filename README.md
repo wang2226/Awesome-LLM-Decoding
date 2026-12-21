@@ -833,6 +833,7 @@ Model: ![](https://img.shields.io/badge/LLM-red)
     ![](https://img.shields.io/badge/LLM-red)
 
 - **Bidirectional Decoding: Improving Action Chunking via Closed-Loop Resampling**  
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
     *Yuejiang Liu, Jubayer Ibn Hamid, Annie Xie, Yoonho Lee, Maximilian Du, Chelsea Finn*.
     [[pdf](https://arxiv.org/pdf/2408.17355)], [[code](https://bid-robot.github.io/)]
     ![](https://img.shields.io/badge/BidirectionalDecoding-blue)
