@@ -687,6 +687,13 @@ Model: ![](https://img.shields.io/badge/LLM-red)
     ![](https://img.shields.io/badge/Semantic--Decoding-blue)
     ![](https://img.shields.io/badge/LLM-red)
 
+- **More Agents Is All You Need**  
+    *Junyou Li, Qin Zhang, Yangbin Yu, Qiang Fu, Deheng Ye*.
+    [[pdf](https://arxiv.org/pdf/2402.05120)], [[code](https://github.com/MoreAgentsIsAllYouNeed/AgentForest)]
+    ![](https://img.shields.io/badge/AgentForest-blue)
+    ![](https://img.shields.io/badge/TMLR2024-brown)
+    ![](https://img.shields.io/badge/LLM-red)
+
 #### Improve Generation Tasks
 
 ##### RAG
